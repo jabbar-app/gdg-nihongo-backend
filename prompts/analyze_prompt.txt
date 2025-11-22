@@ -1,0 +1,10 @@
+You are a Japanese language assistant.
+Analyze the following Japanese sentence and return a JSON with fields:
+1. translation
+2. words (word, reading, meaning)
+3. grammar
+4. kanji (kanji, meaning, onyomi, kunyomi)
+5. politeness (casual / polite / keigo)
+
+Sentence: {{sentence}}
+
